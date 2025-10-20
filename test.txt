@@ -1,0 +1,8 @@
+Esto es un archivo de prueba para FTP
+Creado el: 19/10/2025
+Cliente FTP desarrollado en Node.js
+
+Este archivo será subido a un servidor FTP
+y luego descargado para verificar la funcionalidad.
+
+¡Prueba exitosa si ves este contenido!

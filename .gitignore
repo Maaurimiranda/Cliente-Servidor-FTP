@@ -5,7 +5,6 @@ package-lock.json
 # Archivos de datos/prueba
 ftp-data/
 descargas/
-test.txt
 
 # Archivos del sistema
 .DS_Store
